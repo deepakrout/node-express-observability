@@ -1,0 +1,7 @@
+# Optional trace UI: docker compose up -d, then open http://localhost:16686
+services:
+  jaeger:
+    image: jaegertracing/jaeger:latest
+    ports:
+      - "16686:16686" # UI
+      - "4318:4318"   # OTLP over HTTP
